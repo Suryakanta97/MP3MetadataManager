@@ -9,7 +9,7 @@ mvn clean package
 $AppName = "MP3MetadataManager"
 $AppVersion = "2.0.0"
 $MainJar = "mp3-metadata-manager-2.0.0-all.jar"
-$MainClass = "com.surya.mp3manager.Launcher"
+$MainClass = "com.example.mp3manager.Launcher"
 $InputDir = "target/jpackage-input"
 $OutputDir = "target/installer"
 
