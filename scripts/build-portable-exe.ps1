@@ -15,7 +15,7 @@ jpackage `
   --app-version "2.0.0" `
   --input $InputDir `
   --main-jar "mp3-metadata-manager-2.0.0-all.jar" `
-  --main-class "com.example.mp3manager.Launcher" `
+  --main-class "com.surya.mp3manager.Launcher" `
   --dest $OutputDir
 
 Write-Host "Portable Windows EXE ready at: $OutputDir/MP3MetadataManager/MP3MetadataManager.exe" -ForegroundColor Green

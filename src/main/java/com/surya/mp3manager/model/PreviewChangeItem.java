@@ -1,4 +1,4 @@
-package com.example.mp3manager.model;
+package com.surya.mp3manager.model;
 
 public class PreviewChangeItem {
     private final String fileName;

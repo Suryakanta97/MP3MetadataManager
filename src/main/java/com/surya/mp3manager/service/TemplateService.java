@@ -1,7 +1,7 @@
-package com.example.mp3manager.service;
+package com.surya.mp3manager.service;
 
-import com.example.mp3manager.model.BulkUpdateRequest.Field;
-import com.example.mp3manager.model.Mp3Row;
+import com.surya.mp3manager.model.BulkUpdateRequest.Field;
+import com.surya.mp3manager.model.Mp3Row;
 
 import java.util.*;
 import java.util.regex.Matcher;

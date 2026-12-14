@@ -1,4 +1,4 @@
-package com.example.mp3manager.model;
+package com.surya.mp3manager.model;
 
 import java.nio.file.Path;
 import java.util.EnumMap;

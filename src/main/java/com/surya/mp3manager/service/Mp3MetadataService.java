@@ -1,11 +1,11 @@
-package com.example.mp3manager.service;
+package com.surya.mp3manager.service;
 
-import com.example.mp3manager.model.BulkUpdateRequest;
-import com.example.mp3manager.model.BulkUpdateRequest.ArtworkAction;
-import com.example.mp3manager.model.BulkUpdateRequest.Field;
-import com.example.mp3manager.model.BulkUpdateRequest.Id3TargetVersion;
-import com.example.mp3manager.model.Mp3Row;
-import com.example.mp3manager.model.PreviewChangeItem;
+import com.surya.mp3manager.model.BulkUpdateRequest;
+import com.surya.mp3manager.model.BulkUpdateRequest.ArtworkAction;
+import com.surya.mp3manager.model.BulkUpdateRequest.Field;
+import com.surya.mp3manager.model.BulkUpdateRequest.Id3TargetVersion;
+import com.surya.mp3manager.model.Mp3Row;
+import com.surya.mp3manager.model.PreviewChangeItem;
 import javafx.scene.image.Image;
 import org.jaudiotagger.audio.AudioFile;
 import org.jaudiotagger.audio.AudioFileIO;

@@ -1,4 +1,4 @@
-package com.example.mp3manager.model;
+package com.surya.mp3manager.model;
 
 import javafx.beans.property.SimpleStringProperty;
 import javafx.beans.property.StringProperty;

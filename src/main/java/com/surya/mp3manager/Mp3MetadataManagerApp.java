@@ -1,13 +1,13 @@
-package com.example.mp3manager;
+package com.surya.mp3manager;
 
-import com.example.mp3manager.model.BulkUpdateRequest;
-import com.example.mp3manager.model.BulkUpdateRequest.ArtworkAction;
-import com.example.mp3manager.model.BulkUpdateRequest.Field;
-import com.example.mp3manager.model.BulkUpdateRequest.Id3TargetVersion;
-import com.example.mp3manager.model.Mp3Row;
-import com.example.mp3manager.model.PreviewChangeItem;
-import com.example.mp3manager.service.Mp3MetadataService;
-import com.example.mp3manager.service.SqliteHistoryService;
+import com.surya.mp3manager.model.BulkUpdateRequest;
+import com.surya.mp3manager.model.BulkUpdateRequest.ArtworkAction;
+import com.surya.mp3manager.model.BulkUpdateRequest.Field;
+import com.surya.mp3manager.model.BulkUpdateRequest.Id3TargetVersion;
+import com.surya.mp3manager.model.Mp3Row;
+import com.surya.mp3manager.model.PreviewChangeItem;
+import com.surya.mp3manager.service.Mp3MetadataService;
+import com.surya.mp3manager.service.SqliteHistoryService;
 import javafx.application.Application;
 import javafx.application.Platform;
 import javafx.beans.property.SimpleStringProperty;

@@ -1,4 +1,4 @@
-package com.example.mp3manager;
+package com.surya.mp3manager;
 
 /**
  * Non-Application launcher entry point so shaded fat JARs and jpackage
