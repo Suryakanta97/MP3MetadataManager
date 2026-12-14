@@ -876,8 +876,7 @@ public class Mp3MetadataManagerApp extends Application {
         if (out == null) return;
 
         try (var writer = Files.newBufferedWriter(out.toPath())) {
-            writer.write("File,Path,Title,Artist,Album,AlbumArtist,Genre,Year,Track,Disc,Composer,Comment,Copyright,Publisher,Label,LicenseName,LicenseUrl,ISRC,Encoder,OriginalArtist,ID3Version,Artwork,CreatedDate,ModifiedDate,Status
-");
+            writer.write("File,Path,Title,Artist,Album,AlbumArtist,Genre,Year,Track,Disc,Composer,Comment,Copyright,Publisher,Label,LicenseName,LicenseUrl,ISRC,Encoder,OriginalArtist,ID3Version,Artwork,CreatedDate,ModifiedDate,Status");
             for (Mp3Row r : allRows) {
                 writer.write(String.join(",",
                         csv(r.getFileName()), csv(r.getPath().toString()), csv(r.getTitle()), csv(r.getArtist()),
@@ -887,8 +886,7 @@ public class Mp3MetadataManagerApp extends Application {
                         csv(r.getLicenseName()), csv(r.getLicenseUrl()), csv(r.getIsrc()),
                         csv(r.getEncoder()), csv(r.getOriginalArtist()), csv(r.getTagVersion()),
                         csv(r.getArtworkInfo()), csv(r.getCreationDate()), csv(r.getModifiedDate()),
-                        csv(r.getStatus())) + "
-");
+                        csv(r.getStatus())) + " ");
             }
             statusLabel.setText("Exported CSV report to: " + out.getAbsolutePath());
         } catch (Exception ex) {
@@ -897,7 +895,7 @@ public class Mp3MetadataManagerApp extends Application {
     }
 
     private String csv(String v) {
-        return """ + Objects.toString(v, "").replace(""", """") + """;
+        return "" + Objects.toString(v, "").replace("", "") + "";
     }
 
     private void appendLog(String msg) {
